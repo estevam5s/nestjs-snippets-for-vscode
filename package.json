@@ -1,0 +1,130 @@
+{
+  "name": "nestjs-snippets-for-vscode",
+  "displayName": "Pratics NestJS snippets for VS Code editor + ExpressJS snippets",
+  "description": "Snippets for NestJS + ExpressJS in VS Code editor",
+  "version": "0.1.1",
+  "publisher": "EstevamSouza",
+  "license": "MIT",
+  "icon": "icon.png",
+  "bugs": {
+    "url": "https://github.com/estevam5s/nestjs-snippets-for-vscode/issues"
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "homepage": "https://github.com/estevam5s/nestjs-snippets-for-vscode#readme",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/nestjs-snippets-for-vscode.git"
+  },
+  "galleryBanner": {
+    "color": "#1b1f23",
+    "theme": "dark"
+  },
+  "categories": [
+    "Snippets",
+    "Formatters",
+    "Linters",
+    "Programming Languages",
+    "Education"
+  ],
+  "engines": {
+    "vscode": "^1.30.0"
+  },
+  "keywords": [
+    "nestjs",
+    "express",
+    "javascript",
+    "typescript",
+    "snippets",
+    "vscode"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippets.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippets.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsExpress.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsExpress.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsGraphQL.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsGraphQL.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsPrisma.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsPrisma.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsSequelize.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsSequelize.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsEs7.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsEs7.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsRxJS.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsRxJS.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./src/snippets/snippetsReactJavascript.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./src/snippets/snippetsReactJavascript.json"
+      }
+    ]
+  }
+}
